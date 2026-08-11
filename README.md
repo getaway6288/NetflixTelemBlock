@@ -31,7 +31,7 @@ A lightweight, specialized AdGuard-compatible blocklist designed to block Netfli
 4. Set the name to `Netflix Telemetry`.
 5. Paste the Raw URL:
    ```text
-   https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPO-NAME/main/netflix-tracking.txt
+   https://raw.githubusercontent.com/getaway6288/NetflixTelemBlock/refs/heads/main/netflix-tracking.txt
    ```
 6. Click **Save**.
 
