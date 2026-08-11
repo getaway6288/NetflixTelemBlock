@@ -1,0 +1,9 @@
+! Title: Custom Netflix Telemetry & Tracking Blocklist
+! Description: Blocks Netflix analytics and tracking endpoints without breaking video playback.
+! Homepage: https://github.com/gateway6288/NetflixTelemBlock
+! Version: 1.0.0
+
+! --- Netflix Tracking & Analytics ---
+||customerevents.netflix.com^
+||ichnaea.netflix.com^
+||logs.netflix.com^
